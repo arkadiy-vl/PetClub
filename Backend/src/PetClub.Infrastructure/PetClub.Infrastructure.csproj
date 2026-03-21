@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\PetClub.Application\PetClub.Application.csproj" />
+    <ProjectReference Include="..\PetClub.Domain\PetClub.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
